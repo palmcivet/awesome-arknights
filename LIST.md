@@ -500,6 +500,9 @@
     - 将《明日方舟》干员基建动态小人转换为 Codex v2 宠物的社区项目
 - [Hnsr0327/arknights-base-simulation](https://github.com/Hnsr0327/arknights-base-simulation)
     - 基于干员练度、上线时刻与素材理智价值，搜索最大日均理智收益的循环生产方案，并可导出 MAA 排班表
+- [JNGKZbird/Arknights-Persona-Distill](https://github.com/JNGKZbird/Arknights-Persona-Distill)
+    - [清单](https://github.com/JNGKZbird/Arknights-Persona-Distill/blob/main/LIST.md)
+    - 把干员官方文本（档案、语音、密录、剧情）蒸馏成可注入 AI 的人格提示词包；含单角色、NPC、双向对戏、多角色同台，完整版与精简版。
 
 ### Skills
 
