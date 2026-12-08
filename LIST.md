@@ -430,7 +430,9 @@
 - [klst8/StrongholdProtocolAssistant](https://github.com/klst8/StrongholdProtocolAssistant)
     - 卫戍选调助手：贴在游戏窗口旁的 Windows 桌面助手，自动识别对局并记录干员与装备，支持阵容码分享和按策略盟约推荐
 - [Stardust-minus/Stronghold-RL](https://github.com/Stardust-minus/Stronghold-RL)
-    - 同人复刻的 AI 座位强化学习环境与 PPO 训练器，含评估、部署选位和纯 JS 推理
+    - 为 [Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol) 的 AI 队友席位训练的强化学习环境与 PPO 训练器，含评估、部署选位和纯 JS 推理
+- [ArkStrongholdRL/ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness)
+    - 基于 MaaFramework 的卫戍协议规程模式自动化，在 Windows 与 MuMu 上用强化学习策略开局、续跑和循环挂机
 
 ## 游戏 Mod
 
