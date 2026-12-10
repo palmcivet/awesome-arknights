@@ -436,6 +436,8 @@
 - [ArkStrongholdRL/ArkGuardRL-Core](https://github.com/ArkStrongholdRL/ArkGuardRL-Core)
     - 《卫戍协议：盟约》单人绝境的 Gymnasium 环境，Rust 与 PyO3 负责战斗、观测和特征
     - [Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol) 提供上游模拟实现
+- [bluenight258/arknights-stronghold-ai](https://github.com/bluenight258/arknights-stronghold-ai)
+    - 基于 PPO 与规则专家的卫戍协议仿真训练，配合 MaaFramework 和 PySide6 在 Windows 与 MuMu 上实机托管
 
 ## 游戏 Mod
 
