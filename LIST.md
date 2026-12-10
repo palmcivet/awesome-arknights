@@ -492,6 +492,9 @@
 
 - [MT-SUPER-POWER/Sts2ArknightsMod](https://github.com/MT-SUPER-POWER/Sts2ArknightsMod)
     - 杀戮尖塔 2 巫恋 mod
+- [chugebreeze-sys/AstesiaMod](https://github.com/chugebreeze-sys/AstesiaMod)
+    - 杀戮尖塔 2 星极角色 mod
+    - [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3844066758)
 
 ## AI 相关
 
